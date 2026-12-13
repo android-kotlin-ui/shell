@@ -9,7 +9,7 @@ Android Root / Shizuku 命令执行库（从 AutoAccountingOrg/AutoAccounting �
 
 ```kotlin
 // settings.gradle.kts: maven { url = uri("https://jitpack.io") }
-implementation("com.github.AnkioTomas:shell:<tag>")
+implementation("com.github.android-kotlin-ui:shell:<tag>")
 ```
 
 ```kotlin
